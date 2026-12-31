@@ -1,0 +1,6 @@
+{
+  "name": "ProImage Studio",
+  "description": "Ad-free offline-first image compressor, DPI & passport studio, PDF suite, effects, signature maker, and Gemini AI OCR & enhancement tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
